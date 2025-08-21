@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Apply saved theme before app mounts to avoid flash
+      (function(){
+        try {
+          const saved = localStorage.getItem('theme') || 'system';
+          const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          const isDark = saved === 'dark' || (saved === 'system' && prefersDark);
+          document.documentElement.classList.toggle('dark', isDark);
+        } catch(e) {}
+      })();
+    </script>
+    <title>Vue 3 Not Defteri</title>
+    <script type="module" crossorigin src="/assets/index-CzzpJzTv.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CEjjAnTb.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
